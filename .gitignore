@@ -1,0 +1,40 @@
+# project data / generated outputs
+data/
+scratch/
+documents/
+figures/
+
+# macOS
+.DS_Store
+
+# R history / session files
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+
+# R build/check outputs
+*-Ex.R
+/*.tar.gz
+/*.Rcheck/
+
+# caches / temp markdown
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+
+# environment / secrets
+.Renviron
+.httr-oauth
+
+# pkgdown / deploy
+docs/
+rsconnect/
+
+# temporary translation files
+po/*~
